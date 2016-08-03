@@ -2,6 +2,7 @@ Welcome to the - wiki!
 
 
 https://github.com/AngularClass/angular2-webpack-starter/issues/696
+
 Step 1: Install both jquery and bootstrap
 
 npm install jquery bootstrap --save
